@@ -8,7 +8,7 @@
 
 ## 🔭 Research
 
-[**Explainable Malware Variant Generation**](https://github.com/sultanasabiha/malware-family-generation)* (under review)*  
+[**Explainable Malware Variant Generation**](https://github.com/sultanasabiha/malware-family-generation) *(under review)*  
 Multi-objective search (NSGA-II) that generates add-only malware variants which stay typical of their source family while confusing family classifiers. SHAP is used to explain which features drive each family shift. The variants are tested for transfer to unseen detectors and used to harden classifiers.
 
 **XOAI — Explainability Evaluation & OOD Detection Toolkit** *(DRDO, private)*  
